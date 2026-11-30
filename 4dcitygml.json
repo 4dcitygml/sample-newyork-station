@@ -11,6 +11,7 @@
   "map": { "tiles": "osm", "center": [40.7527, -73.9772], "zoom": 16 },
   "attribution": "NYC 3D Building Massing Model — NYC Office of Technology and Innovation (DoITT), NYC Open Data",
   "license": "NYC Open Data Terms",
-  "tools": "0804fc449e1cc517898e852878820397204c3541",
-  "min_hub": "hub-v2.0.0"
+  "tools": "fdbda6192330d5fcaf2303097877f3b82cc6897a",
+  "min_hub": "hub-v3.0.0",
+  "proposal_reviewers": 1
 }
