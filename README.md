@@ -3,12 +3,13 @@
 <!-- practice-repo-template: README for the 4dcitygml demo repo
 sample-newyork-station. CityGML for the Grand Central area published as a
 manually reset practice environment. Not a production city deployment — a
-learning ground for the tools, the PR flow, and collaborative data upkeep. -->
+learning ground for the tools, the proposal flow, and collaborative data upkeep. -->
 
-Building data (CityGML) for the Grand Central Terminal area, collaboratively
-maintained via pull requests. **This is a practice repository that is reset
-manually when needed** — designed for learning the editing workflows and tools before
-contributing to production city data.
+Building data (CityGML) for the Grand Central Terminal area, maintained together:
+anyone can propose a change with the editing tools, and the city's people look at
+each proposal before it is taken in. **This is a practice repository that is
+reset manually when needed** — designed for learning the editing workflows and tools
+before contributing to production city data.
 
 - **Get started (practice):** open a terminal (how:
   [Getting started, section 1](docs/getting-started.md#1-quick-start-one-command)) and paste one line.
@@ -21,15 +22,15 @@ contributing to production city data.
   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/4dcitygml/tools/install-v1/install/citygml.ps1))) 4dcitygml/sample-newyork-station
   ```
   The shared editing tools are downloaded from `4dcitygml/tools`, verified, and
-  connect to this city; you do not need to clone the repository (the tools create
-  your own copy). How to open them next time, with or without a desktop icon:
+  connect to this city; they bring the data to your computer and send your proposal
+  to the city. How to open them next time, with or without a desktop icon:
   [Getting started, section 7](docs/getting-started.md#7-next-time). The line
   installs or starts; running it again is always safe. Newer versions are offered
   inside the tools. If you installed with the starter kit before September 2026,
   run the line once more (the old installation stays in place and can be deleted).
   Step by step, including working with Git directly: [Getting started](docs/getting-started.md).
 - **Practice photos:** `docs/practice-photos/` holds four facade photos of this area
-  (CC0 / public domain) for practising the texture editor; sources in
+  (CC0 / public domain) for practicing the Texture Editor; sources in
   [CREDITS.md](docs/practice-photos/CREDITS.md).
 - **Data source & license:** see `4dcitygml.json` (`attribution` / `license`).
   NYC 3D Building Massing Model — NYC Office of Technology and Innovation
@@ -37,13 +38,6 @@ contributing to production city data.
 - **Building ID:** the NYC BIN is used when assigned. The upstream placeholder
   `1000000` is not treated as an identifier; those three buildings fall back to
   their unique source `gml:id` without modifying the source data.
-- **Look & feel:** `theme.json` (declarative tokens only; changes go through PR
-  review).
-- **City logo (optional):** set `logo` in `4dcitygml.json` to a raster image
-  (png / jpg / jpeg / webp, ≤ 1 MiB) inside this repository; it is shown
-  top-left in every tool. SVG is not accepted — an SVG opened directly can
-  execute scripts, which would break the "no XSS by construction" design shared
-  with themes.
 
 ## Viewing the data in a standalone viewer
 
@@ -55,34 +49,25 @@ by KIT (successor of the FZKViewer) opens
 6.3) also displays it. The file has no textures, so downloading the single
 GML file is enough.
 
-To edit attributes and propose changes, use the shared editing tool (see
+To edit attributes and propose changes, use the shared editing tools (see
 "Get started" above).
 
 ## Practice Environment
 
-This repository is a sandbox for practicing the editing tools and PR workflows
+This repository is a sandbox for practicing the editing tools and the proposal flow
 without affecting production data.
 
-- **Every pull request is reviewed:** the maintainer checks every proposal
-  before it is merged.
-- **Manual reset:** only a maintainer, after entering the confirmation word
-  `RESET`, prepares a pull request that returns the data to `baseline`; the history
-  stays. When it is merged, open proposals that change nothing but data are closed
-  with a note.
-- **After each reset, sync your fork:** If you have a fork of this repository,
-  click **Sync fork** → **Update branch** on GitHub before your next practice
-  session. Otherwise, edits you made before the reset (which were wiped from
-  `main`) would appear in your next PR's diff and be rejected by the
-  commit-scope check.
-  - **If you use the official editing tools:** This sync is automatic every time
-    you start a tool. You do not need to manually sync via GitHub.
+- **Every proposal is looked at:** automated checks run on each proposal, and the
+  city's people look at it before it is taken into the data.
+- **Manual reset:** when needed, a maintainer resets the data to its starting state
+  (`baseline`); the history stays. Proposals that were taken in are undone by the reset.
 
 ## Transparency Notice
 
-Practice pull requests, reviews, and CI comments remain in the normal public
-GitHub history. Collection in a separate practice-log repository is not enabled
-in the current operation. Include only information that may be made public in
-pull requests and comments.
+Practice proposals (issues), pull requests, and comments from the automated checks remain in the
+normal public GitHub history. Collection in a separate practice-log repository is not
+enabled in the current operation. Include only information that may be made public in
+proposals, pull requests and comments.
 
 ---
 
